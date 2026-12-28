@@ -14,7 +14,7 @@ from fastapi.responses import JSONResponse
 
 load_dotenv()
 
-BASE_DIR = Path(__file__).resolve().parent.parent
+BASE_DIR = Path(__file__).resolve().parent
 SADTALKER_DIR = Path(os.getenv("SADTALKER_DIR", "/opt/SadTalker")).resolve()
 OUTPUT_DIR = Path(os.getenv("OUTPUT_DIR", str(BASE_DIR / "outputs"))).resolve()
 UPLOAD_DIR = Path(os.getenv("UPLOAD_DIR", str(BASE_DIR / "uploads"))).resolve()
